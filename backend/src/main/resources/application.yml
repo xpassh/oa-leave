@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/oa_leave
+    username: oa
+    password: oa_pass
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+app:
+  jwt:
+    secret: "CHANGE_ME_REPLACE_WITH_SECURE_SECRET" # TODO: override with env variable or secret manager
+    expiration-ms: 3600000
+
+logging:
+  level:
+    root: INFO
+    org.hibernate.SQL: DEBUG

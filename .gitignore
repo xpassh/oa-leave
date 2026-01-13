@@ -1,0 +1,28 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.nar
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+.mvn/
+# IntelliJ
+.idea/
+*.iml
+*.iws
+# VSCode
+.vscode/
+# Node
+node_modules/
+dist/
+# Logs
+logs/
+*.log
+# env
+.env
+
+# macOS
+.DS_Store
